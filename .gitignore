@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env
+
+#temp
+codebase/
+
+# Java
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs and databases
+*.log
+*.db
+!debug_knowledge_vectors.db
+!planner_history.db
+!planner_history.db-shm
+!planner_history.db-wal
+
+# Operating System files
+.DS_Store
+Thumbs.db
